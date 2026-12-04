@@ -64,7 +64,7 @@ jobs:
                 if ($0 ~ /^[[:space:]]*#/ || $0 ~ /^[[:space:]]*$/) next
                 if (!seen[$0]++) print
               }
-            ' "${downloaded_files[@]}"
+            ' "${downloaded_files[@]}" mate.local.list
           } > mate.list
 
           grep -Eq '^[A-Z][A-Z0-9-]*,' mate.list
